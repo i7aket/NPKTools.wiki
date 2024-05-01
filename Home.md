@@ -16,8 +16,11 @@ Fertilizer Optimizer is a tool developed on the .NET platform that helps adjust 
 Nutrient Calculation: It computes the ppm concentrations of major and minor plant nutrients including nitrogen (in forms of nitrate, ammonium, and amine), phosphorus, potassium, magnesium, sulfur, calcium, and trace elements such as iron, copper, manganese, zinc, boron, molybdenum, chlorine, silicon, selenium, and sodium.
 Flexible Dilution: Users can specify the volume of water in liters for the dilution process. This flexibility allows for accurate adjustment of nutrient concentrations based on different watering needs or systems.
 
-### Fertilizer Optimizer
-- The FertilizerOptimizer receives a nutrient target in NPK values, a list of available fertilizers for blending, and specific precision settings. These inputs enable it to calculate the optimal mix of fertilizers that meets the desired nutrient levels as closely as possible according to the specified accuracy requirements.
+### Fertilizer Optimizer Preconfigured
+- FertilizerOptimizationService is an preconfigured version of the FertilizerOptimizer. It includes:
+- 17 basic types of macronutrient fertilizers combined into 18 different sets to optimize the selection process.
+- 17 types of micronutrient fertilizers grouped into four main sets: basic, sulfate, nitrate, and chelated.
+- During the selection of macronutrient fertilizers, the service conducts two searches: in the first, sulfur is accounted for as specified, while the second search excludes sulfur coefficients to expand the possible options.
 
 ## Developers
 This tool was developed by **Anatoliy Yermakov**.
@@ -36,12 +39,10 @@ The project maintains a high standard of code quality with 99% unit test coverag
 
 ## Roadmap:
 ### Optimal Fertilizer Ratio Finder: ✔ Completed - Currently in final testing phase.
-Description: This feature calculates the best combination of fertilizers from a provided collection based on fertilizer attributes and the desired ppm (parts per million) profile. This process optimizes nutrient delivery for specific agricultural needs.
 ### PPM Calculation for Fertilizer Mixtures: ✔ Completed - Currently in final testing phase.
-Description: This function computes the PPM (parts per million) of nutrients in a given mixture of fertilizers, taking into account the weights of the fertilizers and the volume of liquid in which they will be dissolved. This is crucial for ensuring the accuracy of nutrient delivery according to the specified agricultural requirements.
 ### NPKOptimizer Preconfigured: ✔ Completed - Currently in final testing phase..
-Description: A preconfigured version featuring approximately 40 fertilizers, built using Fertilizer Composition, and more than 20 fertilizer blending scenarios.
 ### Addition to NuGet (after documentation revisions and functional testing)
+
 ## Contact Information:
 - **LinkedIn**: [Anatoliy Yermakov](https://www.linkedin.com/in/anatoliyyermakov)
 
