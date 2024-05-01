@@ -40,7 +40,8 @@ Description: This feature calculates the best combination of fertilizers from a 
 ### PPM Calculation for Fertilizer Mixtures: ✔ Completed - Currently in final testing phase.
 Description: This function computes the PPM (parts per million) of nutrients in a given mixture of fertilizers, taking into account the weights of the fertilizers and the volume of liquid in which they will be dissolved. This is crucial for ensuring the accuracy of nutrient delivery according to the specified agricultural requirements.
 ### NPKOptimizer Preconfigured: ✔ Completed - Currently in final testing phase..
-Description: A preconfigured version featuring over 40 fertilizers, built using Fertilizer Composition, and more than 20 fertilizer blending scenarios.
+Description: A preconfigured version featuring approximately 40 fertilizers, built using Fertilizer Composition, and more than 20 fertilizer blending scenarios.
+### Addition to NuGet (after documentation revisions and functional testing)
 ## Contact Information:
 - **LinkedIn**: [Anatoliy Yermakov](https://www.linkedin.com/in/anatoliyyermakov)
 
