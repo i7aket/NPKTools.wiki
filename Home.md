@@ -21,6 +21,11 @@ Flexible Dilution: Users can specify the volume of water in liters for the dilut
 - During the selection of macronutrient fertilizers, the service conducts two searches: in the first, sulfur is accounted for as specified, while the second search excludes sulfur coefficients to expand the possible options.
 ### NPKTools.Optimizer.PpmTargetParser
 - Project primarily focuses on parsing strings that represent the concentration of various elements in parts per million (ppm) and converting them into structured PpmTarget objects which can be further processed or analyzed within the system. The NPKTools.Optimizer.PpmTargetParser project is designed as a specialized component within the NPKTools suite, aimed at interpreting and transforming user input into actionable data models.
+### [Telegram Bot](http://t.me/GreenSecrets_bot)
+<a href="http://t.me/GreenSecrets_bot">
+  <img src="https://syt.in.ua/images/7cf3e8a4-e670-4e0f-a7f7-ae529b414a6d.jpg" alt="Telegram Bot QR Code" width="100"/>
+</a>
+
 ## Developers
 This tool was developed by **Anatoliy Yermakov**.
 - **LinkedIn**: [Anatoliy Yermakov](https://www.linkedin.com/in/anatoliyyermakov)
